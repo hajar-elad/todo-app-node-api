@@ -1,0 +1,111 @@
+/* genarl pages*/
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(45deg, black, gray, white);
+    background-size: cover;
+    color: rgb(230, 237, 252);
+}
+
+/* styles for login & sign-up page */
+.login-page,
+.sign-up-page {
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(230, 237, 252);
+    border-radius: 8px;
+    background-color: rgb(87, 86, 86);
+}
+
+.login-btn,
+.sign-in-btn {
+    width: 45%;
+    height: 27px;
+    align-self: center;
+    background: linear-gradient(45deg, black, gray, white);
+    border-color: rgb(230, 237, 252);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    color: rgb(230, 237, 252);
+}
+
+.login-btn:hover,
+.sign-in-btn:hover {
+    transform: scale(1.05);
+    /* Slight grow effect on hover */
+}
+
+input {
+    width: 98%;
+    background-color: rgb(245, 248, 255);
+    border: none;
+    border-radius: 8px;
+}
+
+.login-form,
+.registration-form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.sign-up-page,
+.logout-btn {
+    display: none;
+}
+
+.sign-up-link,
+.login-link {
+    background-color: transparent;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* style for todos page */
+
+.todos-dashboard-page {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todos-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.add-todo-btn,
+.delete-todo-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+    background: linear-gradient(45deg, black, gray, white);
+    border: none;
+    cursor: pointer;
+    color: rgb(230, 237, 252);
+}
+
+.add-todo-form {
+    display: flex;
+    gap: 10px;
+}
